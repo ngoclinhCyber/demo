@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:172554,50:433878,100:9F7AEA&text=PHAM%20NGOC%20LINH&fontColor=ffffff&fontSize=43&fontAlignY=38&desc=Business%20Analysis%20%7C%20AI%20%7C%20Product%20Engineering&descAlignY=60" alt="Portfolio banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=9F7AEA&center=true&vCenter=true&width=650&lines=Aspiring+Technical+Business+Analyst;AI+Product+Builder;Vietnam+-+Japan+Digital+Innovation" alt="Career interests"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=9F7AEA&center=true&vCenter=true&width=650&lines=Business+Analyst+Intern+%2F+Fresher;Learning+Business+Analysis;Vietnam+-+Japan+Digital+Innovation" alt="Career interests"/>
 
 **Think like an Analyst. Build like an Engineer. Create like a Founder.**
 
@@ -19,20 +19,16 @@ Mình là **Phạm Ngọc Linh**, sinh viên Công nghệ thông tin tại **H�
 - Tìm hiểu cách kết nối nhu cầu người dùng, mục tiêu kinh doanh và giải pháp kỹ thuật.
 - Đặc biệt quan tâm đến các sản phẩm công nghệ kết nối Việt Nam – Nhật Bản.
 
-## 🎯 Business Analysis & Product Skills
+## 📋 Chuyên môn & Năng lực BA
 
-Các năng lực đang học tập và thực hành:
+Kiến thức nền tảng đang học và thực hành — định hướng Intern/Fresher Business Analyst.
 
-| Lĩnh vực | Nội dung |
+| Nhóm năng lực | Trọng tâm thực hành |
 |---|---|
-| Product Discovery | User research, problem statement, stakeholder analysis |
-| Requirements | BRD, SRS, user stories, use cases, acceptance criteria |
-| System Modeling | BPMN, UML, activity diagram, sequence diagram, ERD |
-| Technical BA | REST API, JSON, SQL, database design, API documentation |
-| Product Strategy | MVP, roadmap, backlog, prioritization, KPI |
-| Quality Assurance | Test cases, UAT, validation, traceability |
-| AI Product | Prompt engineering, RAG, AI workflows, evaluation |
-| Engineering | Fullstack development, Git, Docker, CI/CD fundamentals |
+| Phân tích & Đặc tả | Thu thập yêu cầu, phân biệt yêu cầu chức năng và phi chức năng, User Story, Acceptance Criteria, SRS cơ bản |
+| Mô hình hóa hệ thống | User Flow, Use Case, Activity Diagram, ERD cơ bản |
+| Kiểm soát chất lượng | Viết Test Case, kiểm tra trường hợp hợp lệ và không hợp lệ, SQL (SELECT, JOIN), làm quen UAT |
+| Phối hợp kỹ thuật | Đọc hiểu REST API, JSON, kiểm tra API bằng Postman, trao đổi yêu cầu với Developer và QA |
 
 ## 🚀 Featured Projects
 
@@ -41,7 +37,7 @@ Các năng lực đang học tập và thực hành:
 
 ![Status](https://img.shields.io/badge/Status-In%20Development-6366f1?style=flat-square)
 
-**Vai trò:** Product Founder · Business Analysis · Fullstack Development
+**Vai trò:** Khởi xướng dự án · Phân tích yêu cầu · Phát triển ứng dụng
 
 Nền tảng định hướng phát triển năng lực tiếng Nhật, kết nối nghề nghiệp và hỗ trợ hội nhập Nhật Bản.
 
@@ -52,7 +48,7 @@ Nền tảng định hướng phát triển năng lực tiếng Nhật, kết n�
 | MIRAI Life | Trợ lý thông tin và giao tiếp trong cuộc sống tại Nhật |
 | Talent Passport | Hồ sơ năng lực và tiến độ học tập |
 
-**BA deliverables định hướng:** User journey, requirements, ERD, API specification, wireframe, backlog, acceptance criteria.
+**Tài liệu BA định hướng:** User Flow, Use Case, User Story, Acceptance Criteria, Wireframe và ERD cơ bản.
 
 **Technology direction:** React · TypeScript · Java Spring Boot · PostgreSQL · Redis · RAG · Docker.
 
@@ -74,7 +70,7 @@ Nền tảng định hướng phát triển năng lực tiếng Nhật, kết n�
 
 *Các tính năng trên là định hướng sản phẩm, không phải tuyên bố đã triển khai đầy đủ.*
 
-## 🛠 Technology & Tools
+## 🛠 Công nghệ & Công cụ đang học và thực hành
 
 **Business Analysis & Design**
 
@@ -132,11 +128,14 @@ flowchart LR
 <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ngoclinhCyber&theme=tokyo-night&hide_border=true" alt="Contribution activity"/>
 </div>
 
-## 🤝 Career Vision & Contact
+## 📬 Kết nối với mình
 
-Mục tiêu của mình là trở thành Technical Business Analyst có khả năng hiểu nghiệp vụ, trao đổi hiệu quả với đội kỹ thuật và tham gia xây dựng sản phẩm AI mang lại giá trị thực tế.
+<div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-ngoclinhCyber-181717?style=for-the-badge&logo=github)](https://github.com/ngoclinhCyber)
+[![Email](https://img.shields.io/badge/EMAIL-phamngoclinhtq2006%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555)](mailto:phamngoclinhtq2006@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-ngoclinhCyber-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=555555)](https://github.com/ngoclinhCyber)
+
+</div>
 
 <div align="center">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:172554,100:9F7AEA" alt="Footer"/>
